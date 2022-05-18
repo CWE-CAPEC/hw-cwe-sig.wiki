@@ -1,2 +1,0 @@
-# Physical and Environment Category
-
