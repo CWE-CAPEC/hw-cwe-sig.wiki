@@ -21,7 +21,7 @@ Physical and Environmental Hazards
 
 This category's weaknesses are associated with hazards related to the physical environment in which a system operates.  These hazards can undermine a component's reliability, security, or resilience when subjected to extreme conditions.  Hazards include severe temperatures, component aging, under-voltages, overvoltages, clock transients, materials manipulation, electromagnetic interference, exposure to light (such as UV, X-rays, or lasers), or exposure to ionizing radiation.
 
-##Physical and Environmental Related CWEs
+## Physical and Environmental Related CWEs
 
 * CWE-1319: Improper Protection against Electromagnetic Fault Injection (EM-FI)
 * CWE-1300: Improper Protection of Physical Side Channels
