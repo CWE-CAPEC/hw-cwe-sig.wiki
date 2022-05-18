@@ -6,6 +6,7 @@ I want to bring to your attention an existing CWE entry whose extended descripti
 2)	If similar, what is the purpose of creating a new category?  It is possible to organize related CWEs to be children of CWE-1384.  
 3)	I’ve listed all the CWE entries below that we have identified that would be organized under this new category.  Does it make sense to make them all children of CWE-1384?
 4)	Is there a use case for CWE where having these organized under a category vs a child/parent relationship is preferable?
+
 What say you?
 
 
