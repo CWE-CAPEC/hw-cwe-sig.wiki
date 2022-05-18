@@ -1,4 +1,13 @@
-# Physical and Environment Category
+# Physical and Environment Category Working Notes
+
+## SIG Questions to Consider
+I want to bring to your attention an existing CWE entry whose extended description reads very similar to the category text we just developed. Thanks to Steve Christey for the pointer.  With this new information I have a few asks of the group:
+1)	Do you agree that the descriptions of CWE-1384 and the new category are similar?  I think they are but want to hear your opinions. 
+2)	If similar, what is the purpose of creating a new category?  It is possible to organize related CWEs to be children of CWE-1384.  
+3)	I’ve listed all the CWE entries below that we have identified that would be organized under this new category.  Does it make sense to make them all children of CWE-1384?
+4)	Is there a use case for CWE where having these organized under a category vs a child/parent relationship is preferable?
+What say you?
+
 
 ## Reference Material
 CWE-1384: Improper Handling of Extreme Physical Environment Conditions
