@@ -73,3 +73,7 @@ Conditions and characteristics of concern are:
 * **Component aging and degradation**
 * **Materials manipulation:** focused ion beams (FIB), etc.
 * **Exposure to radiation:** x-rays, cosmic radiation, etc.
+
+| foo | bar |
+| --- | --- |
+| baz | bim |
