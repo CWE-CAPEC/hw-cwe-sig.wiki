@@ -48,9 +48,11 @@ This category's weaknesses are associated with hazards related to the physical e
 *: Indicates that this CWE is currently organized as a child of CWE-1384.
 
 ## CWE-1384 Draft Update
+
 Compare to https://cwe.mitre.org/data/definitions/1384.html
 
 **Title**
+
 CWE-1384: Improper Handling of Extreme Physical Conditions or Harsh Environments
 
 **Description**
@@ -58,6 +60,7 @@ CWE-1384: Improper Handling of Extreme Physical Conditions or Harsh Environments
 The product does not properly detect and handle extreme physical conditions or harsh environments that are naturally occurring or artificially induced.
 
 **Extended Description**
+
 Hardware products are typically only guaranteed to behave correctly within certain physical limits or environmental conditions. Such products cannot necessarily control the physical or external conditions that they are subjected to. However, the inability to detect and handle such conditions can undermine a component's reliability, security, or resilience.  Extreme and harsh conditions can occur naturally or induced artificially. [ADD EXAMPLE]
   
 Conditions and characteristics of concern are: 
