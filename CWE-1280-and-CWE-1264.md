@@ -1,13 +1,13 @@
 # CWE-1280 and CWE-1264 working notes
 
 ## Entry Name, Description and Examples
-CWE-1280: Access Control Check Implemented After Asset is Accessed 
-Description: https://cwe.mitre.org/data/definitions/1280.html#Description
-Examples: https://cwe.mitre.org/data/definitions/1280.html#Description
+- CWE-1280: Access Control Check Implemented After Asset is Accessed 
+- Description: https://cwe.mitre.org/data/definitions/1280.html#Description
+- Examples: https://cwe.mitre.org/data/definitions/1280.html#Description
 
-CWE-1264: Hardware Logic with Insecure De-Synchronization between Control and Data Channels
-Description: https://cwe.mitre.org/data/definitions/1264.html#Description
-Examples: https://cwe.mitre.org/data/definitions/1264.html#Demonstrative_Examples
+- CWE-1264: Hardware Logic with Insecure De-Synchronization between Control and Data Channels
+- Description: https://cwe.mitre.org/data/definitions/1264.html#Description
+- Examples: https://cwe.mitre.org/data/definitions/1264.html#Demonstrative_Examples
 
 ## SIG points to consider
 1. Do you disagree that the two entries are not duplicates?
