@@ -58,11 +58,11 @@ Hardware products are typically only guaranteed to behave correctly within certa
   
 Conditions and characteristics of concern are: 
 * **Atmospheric characteristics:** extreme temperature ranges, excessive dust, high humidity, etc.
-* Industrial environments: high vibrations, shocks, smoke, dust, explosive gases, etc.
-* Interference: electromagnetic interference (EMI), radio frequency interference (RFI), etc.
-* Assorted light sources: white light, ultra-violet light (UV), lasers, infrared (IR), etc. 
-* Power variances: spikes, sags, surges, swells, brownouts, blackouts, under-voltages, over-voltages, under-current, over-current, etc.
-* Clock variances: glitching, overclocking, clock stretching, etc.
-* Component aging and degradation
-* Materials manipulation: focused ion beams (FIB), etc.
-* Exposure to radiation: x-rays, cosmic radiation, etc.
+* **Industrial environments:** high vibrations, shocks, smoke, dust, explosive gases, etc.
+* **Interference:** electromagnetic interference (EMI), radio frequency interference (RFI), etc.
+* **Assorted light sources:** white light, ultra-violet light (UV), lasers, infrared (IR), etc. 
+* **Power variances:** spikes, sags, surges, swells, brownouts, blackouts, under-voltages, over-voltages, under-current, over-current, etc.
+* **Clock variances:** glitching, overclocking, clock stretching, etc.
+* **Component aging and degradation
+* **Materials manipulation:** focused ion beams (FIB), etc.
+* **Exposure to radiation:** x-rays, cosmic radiation, etc.
