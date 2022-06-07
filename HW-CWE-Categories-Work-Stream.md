@@ -57,7 +57,7 @@ The product does not properly detect and handle extreme physical conditions or h
 Hardware products are typically only guaranteed to behave correctly within certain physical limits or environmental conditions. Such products cannot necessarily control the physical or external conditions that they are subjected to. However, the inability to detect and handle such conditions can undermine a component's reliability, security, or resilience.  Extreme and harsh conditions can occur naturally or induced artificially. [ADD EXAMPLE]
   
 Conditions and characteristics of concern are: 
-* Atmospheric characteristics: extreme temperature ranges, excessive dust, high humidity, etc.
+* **Atmospheric characteristics:** extreme temperature ranges, excessive dust, high humidity, etc.
 * Industrial environments: high vibrations, shocks, smoke, dust, explosive gases, etc.
 * Interference: electromagnetic interference (EMI), radio frequency interference (RFI), etc.
 * Assorted light sources: white light, ultra-violet light (UV), lasers, infrared (IR), etc. 
