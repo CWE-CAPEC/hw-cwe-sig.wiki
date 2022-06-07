@@ -63,6 +63,6 @@ Conditions and characteristics of concern are:
 * **Assorted light sources:** white light, ultra-violet light (UV), lasers, infrared (IR), etc. 
 * **Power variances:** spikes, sags, surges, swells, brownouts, blackouts, under-voltages, over-voltages, under-current, over-current, etc.
 * **Clock variances:** glitching, overclocking, clock stretching, etc.
-* **Component aging and degradation
+* **Component aging and degradation**
 * **Materials manipulation:** focused ion beams (FIB), etc.
 * **Exposure to radiation:** x-rays, cosmic radiation, etc.
