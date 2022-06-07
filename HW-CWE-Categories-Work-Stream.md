@@ -54,6 +54,7 @@ Compare to https://cwe.mitre.org/data/definitions/1384.html
 CWE-1384: Improper Handling of Extreme Physical Conditions or Harsh Environments
 
 **Description**
+
 The product does not properly detect and handle extreme physical conditions or harsh environments that are naturally occurring or artificially induced.
 
 **Extended Description**
